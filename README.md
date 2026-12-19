@@ -1,6 +1,10 @@
-# 🚗 Smart Car Parking System
+# ParkSight — Computer Vision Parking Management
 
-A production-ready, AI-powered parking management system with real-time slot detection, booking capabilities, and payment integration.
+**Portfolio scope:** Prototype source; camera, booking, payment and operational integration require verification before live public use.
+
+[Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
+
+An AI-powered prototype for parking management system with real-time slot detection, booking capabilities, and payment integration.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
@@ -33,7 +37,7 @@ A production-ready, AI-powered parking management system with real-time slot det
 - Responsive layout for all devices
 - Toast notifications for user feedback
 
-### 🛠️ Production-Ready Infrastructure
+### 🛠️ Deployment Infrastructure
 - Structured logging with file rotation
 - Comprehensive error handling
 - Health check endpoints
