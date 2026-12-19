@@ -1,50 +1,52 @@
 # ParkSight — Computer Vision Parking Management
 
-**Portfolio scope:** Prototype source; camera, booking, payment and operational integration require verification before live public use.
+A computer vision prototype that combines slot occupancy detection, parking availability, reservations, and WebSocket updates through a React interface and FastAPI service.
+
+**Current status:** Prototype source; camera, booking, payment and operational integration require verification before live public use.
 
 [Project directory](https://hasnainchavhan.github.io/#projects) · [Deployment and verification map](https://github.com/HasnainChavhan/HasnainChavhan.github.io/blob/main/docs/DEPLOYMENT_STATUS.md)
 
-An AI-powered prototype for parking management system with real-time slot detection, booking capabilities, and payment integration.
+A computer vision parking management prototype with real-time slot detection, booking capabilities, and payment integration.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.11+-blue.svg)
 ![React](https://img.shields.io/badge/react-18.2+-blue.svg)
 ![FastAPI](https://img.shields.io/badge/fastapi-0.109+-green.svg)
 
-## ✨ Features
+## Features
 
-### 🔐 Authentication & Security
+### Authentication & Security
 - JWT-based authentication with access and refresh tokens
 - Secure password hashing with bcrypt
 - Rate limiting to prevent API abuse
 - CORS configuration for secure cross-origin requests
 
-### 🎯 Real-time Parking Management
+### Real-time Parking Management
 - AI-powered vehicle detection using YOLOv8
 - Live CCTV feed with detection overlays
 - WebSocket-based real-time slot updates
 - Automatic status synchronization across all clients
 
-### 💳 Booking & Payments
+### Booking & Payments
 - Interactive booking interface
 - Razorpay payment gateway integration
 - Duration-based pricing calculation
 - Booking history and management
 
-### 📊 Dashboard & Analytics
+### Dashboard & Analytics
 - Real-time statistics (total, available, occupied, reserved slots)
 - Professional glassmorphism UI design
 - Responsive layout for all devices
 - Toast notifications for user feedback
 
-### 🛠️ Deployment Infrastructure
+### Deployment Infrastructure
 - Structured logging with file rotation
 - Comprehensive error handling
 - Health check endpoints
 - Environment-based configuration
 - Database migrations support
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────┐      ┌─────────────────┐      ┌─────────────────┐
@@ -65,7 +67,7 @@ An AI-powered prototype for parking management system with real-time slot detect
                          └─────────────────┘
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -134,7 +136,7 @@ python inference.py
 
 The ML service will be available at: http://localhost:5000
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 parking-system/
@@ -185,7 +187,7 @@ parking-system/
 └── README.md                        # This file
 ```
 
-## 🔧 Configuration
+## Configuration
 
 ### Backend Environment Variables
 
@@ -241,7 +243,7 @@ VITE_WS_BASE_URL=ws://localhost:8000
 VITE_ML_SERVICE_URL=http://localhost:5000
 ```
 
-## 📚 API Documentation
+## API Documentation
 
 ### Authentication
 
@@ -317,7 +319,7 @@ ws.onmessage = (event) => {
 };
 ```
 
-## 🎨 UI Features
+## UI Features
 
 - **Glassmorphism Design**: Modern frosted glass effect with backdrop blur
 - **Gradient Backgrounds**: Vibrant color transitions
@@ -327,7 +329,7 @@ ws.onmessage = (event) => {
 - **Responsive Layout**: Works seamlessly on mobile, tablet, and desktop
 - **Professional Typography**: Google Fonts (Inter, Outfit)
 
-## 🔒 Security Features
+## Security Features
 
 - JWT-based authentication with automatic token refresh
 - Password hashing using bcrypt
@@ -338,7 +340,7 @@ ws.onmessage = (event) => {
 - XSS protection
 - Environment-based secrets management
 
-## 📊 Monitoring & Logging
+## Monitoring & Logging
 
 - Structured logging with Loguru
 - File rotation (10MB per file)
@@ -347,7 +349,7 @@ ws.onmessage = (event) => {
 - Performance monitoring
 - Health check endpoints
 
-## 🚢 Deployment
+## Deployment
 
 ### Production Checklist
 
@@ -372,7 +374,7 @@ Docker support will be added in the next update with:
 - PostgreSQL database
 - Redis for caching
 
-## 🧪 Testing
+## Testing
 
 ```bash
 # Backend tests
@@ -384,19 +386,19 @@ cd frontend
 npm run test
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License.
 
-## 👥 Authors
+## Authors
 
 - Hasnain Chavhan -
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - FastAPI for the excellent web framework
 - React for the frontend library
@@ -404,10 +406,10 @@ This project is licensed under the MIT License.
 - Tailwind CSS for the styling framework
 - Razorpay for payment integration
 
-## 📞 Support
+## Support
 
 For support, email chavhanhasnain30@gmail.com or open an issue in the repository.
 
 ---
 
-**Made with ❤️ for efficient parking management**
+**Made with  for efficient parking management**
